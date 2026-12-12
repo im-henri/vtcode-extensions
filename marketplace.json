@@ -16,6 +16,12 @@
       "description": "Inspect and edit binary files with a hex/ASCII grid, data inspector, search, and undo history."
     },
     {
+      "id": "vtcode.rtl",
+      "repository": "https://github.com/im-henri/vtcode-ext-rtl",
+      "name": "RTL Navigator",
+      "description": "Explore VHDL, Verilog and SystemVerilog with semantic highlighting, completion and navigation. Right-click to trace bits to their drivers, inspect clocked logic, explore signal flow and check connections."
+    },
+    {
       "id": "vtcode.waveform-viewer",
       "repository": "https://github.com/im-henri/vtcode-ext-waveform-viewer",
       "name": "Waveform Viewer",
